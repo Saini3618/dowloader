@@ -1,0 +1,181 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header styles */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #333;  /* Dark header color */
+    padding: 10px 20px;
+    color: white;
+    height: 60px;
+}
+
+.logo-img {
+    height: 50px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: yellowgreen;
+    border-radius: 5px;
+}
+
+.language {
+    height: 35px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: transparent;
+    color: white;
+}
+
+/* Main content with different color */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    text-align: center;
+    padding: 20px;
+    background: #f4f4f4;  /* Light gray color for contrast */
+    color: #333;          /* Dark text color */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  /* Soft shadow for depth */
+    border-radius: 8px;
+}
+
+/* Heading and paragraph */
+h1 {
+    font-size: 2.5rem; 
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Input and button */
+.input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.input-field {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.download-btn {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    font-size: 1.2rem;
+    color: white;
+    background: #28a745;  /* Green button */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #218838;
+}
+
+.lan{
+    color: black;
+    background-color: white;
+}
+
+.list{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    margin-left: 7%;
+}
+
+h2{
+    margin-left: 7%;
+}
+.pp{
+    cursor: pointer;
+}
+
+footer {
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #232F3E;
+    color: white;
+    cursor: pointer;
+}
+
+
+footer p {
+    font-size: 1rem;
+    color: white;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .container {
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    .input-field, .download-btn {
+        max-width: 100%;
+    }
+}
